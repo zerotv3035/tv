@@ -1,77 +1,349 @@
-﻿#EXTM3U
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="AndijonMTRKi",Andijon MTRK (576i)
-https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Aqlvoyi",Aqlvoy
-https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZCinemai",BIZ Cinema (1080p)
-https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZCinemai",BIZ Cinema
-https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZMusici",BIZ Music (1080p)
-https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZMusici",BIZ Music
-https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZTVi",BIZ TV (1080p)
-https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZTVi",BIZ TV
-https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Bolajoni",Bolajon (576p)
-https://stream8.cinerama.uz/1007/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BuxoroMTRKi",Buxoro MTRK (720p)
-https://stream8.cinerama.uz/1459/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="CheksizTVi",Cheksiz TV
-https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="DasturxonTVi",Dasturxon TV (576p)
-https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Dunyoboylabi",Dunyo bo'ylab (1080p)
-https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="FargonaMTRKi",Farg'ona MTRK
-https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="FTVi",FTV (576p)
-https://stream8.cinerama.uz/1018/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Kinoteatri",Kinoteatr (1080p)
-https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Madaniyatvamarifati",Madaniyat va ma'rifat (576p)
-https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Mahallai",Mahalla (576p)
-https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="MakonTVi",Makon TV (576i)
-https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Milliyi",Milliy (1080p)
-https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Milliyi",Milliy (480p) [Not 24/7]
-http://milliy.tv/hls/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="MY5i",MY5 (1080p)
-https://st.my5.media/hls/hd/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="MY5i",MY5 (576p)
-https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Navoi",Navo (576p)
-https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="NavoiyMTRKi",Navoiy MTRK (576i)
-https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="NurafshonTVi",Nurafshon TV
-https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Ozbekistoni",O'zbekiston (576p)
-https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Ozbekiston24i",O'zbekiston 24 (1080p)
-https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="OzbekistonTarixii",O'zbekiston Tarixi (1080p)
-https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Qaraqalpaqstani",Qaraqalpaqstan (720p)
-https://stream8.cinerama.uz/1467/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="RenessansTVi",Renessans TV (576p)
-https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="SevimliTVi",Sevimli TV (1080p)
-https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Sporti",Sport
-https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="TaraqqiyotTVi",Taraqqiyot TV
-https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Toshkenti",Toshkent (576p)
-https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="UzReportTVi",UzReport TV (1080p)
-https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Yoshlari",Yoshlar (1080p)
-https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="ZorTVi",Zo'r TV (576p)
-https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
+#EXTM3U8
+#EXTINF:-1,Oʻzbekiston
+https://stream9.itv.uz/t/3vhbCIMcZ21_V4MiBbxcbw/e/1781506074/1001/index.m3u8
+#EXTINF:-1,Yoshlar
+https://stream9.itv.uz/t/lFs7C7maw1GNt3b3RpaPOA/e/1781506075/1002/index.m3u8
+#EXTINF:-1,Toshkent
+https://stream9.itv.uz/t/nBOiY1CpHO_BzHsfSqe9vw/e/1781506076/1003/index.m3u8
+#EXTINF:-1,O'zbekiston 24 HD
+https://stream9.itv.uz/t/5Dd4A3Ew99sgCCXUcELIyg/e/1781506077/1011/index.m3u8
+#EXTINF:-1,Zoʻr TV FHD
+https://stream9.itv.uz/t/1qAVCqVc7Znao8SEscO8Xw/e/1781506070/1286/index.m3u8
+#EXTINF:-1,Zoʻr TV HD
+https://stream9.itv.uz/t/6j7-xwBT2Hh9Z13hvPByIg/e/1772438057/1016/index.m3u8
+#EXTINF:-1,Milliy TV HD
+https://stream9.itv.uz/t/uf8pqYpODTsU9LeSLJM2LQ/e/1781506078/1014/index.m3u8
+#EXTINF:-1,Milliy SD
+https://stream9.itv.uz/t/s13y0qrd8H01OfMip1tYmw/e/1781506078/1216/index.m3u8
+#EXTINF:-1,MY5 HD
+https://stream9.itv.uz/t/8iMuKiG2jLd7LrOvyLBDbA/e/1781506079/1012/index.m3u8
+#EXTINF:-1,MY5 SD
+https://stream9.itv.uz/t/FIIkKliNYx7OWjvayS6OPg/e/1781506080/1217/index.m3u8
+#EXTINF:-1,Sevimli TV FHD
+https://stream9.itv.uz/t/FJI3IT9NS36pY8tNSLspDQ/e/1781537776/1056/index.m3u8
+#EXTINF:-1,iTV Cinema
+https://stream9.itv.uz/t/tVToB-pcFZogDgeUmQ8abA/e/1781506068/4000/index.m3u8
+#EXTINF:-1,Retro TV
+https://stream9.itv.uz/t/JvYN7n2pEkBi67vb1qsleg/e/1781639136/1290/index.m3u8
+#EXTINF:-1,Qiziq TV
+https://stream9.itv.uz/t/55b9wlHXkfjnxumRTyAQPQ/e/1781501113/1291/index.m3u8
+#EXTINF:-1,Taraqqiyot TV
+https://stream9.itv.uz/t/MOvMsxKlE6Mahg_XpQ4gYg/e/1781506094/1204/index.m3u8
+#EXTINF:-1,S-Ikbol
+https://stream9.itv.uz/t/JoFxknXKABK3V4ujyd5Ykw/e/1781639145/1282/index.m3u8
+#EXTINF:-1,NTV
+https://stream9.itv.uz/t/zUhK6l0lQ6zqYXPI07SQJw/e/1781639149/1284/index.m3u8
+#EXTINF:-1,Lux TV
+https://stream9.itv.uz/t/dvzekuIjtSlIE9UxuUvP6A/e/1781639146/1210/index.m3u8
+#EXTINF:-1,Biz TV
+https://stream9.itv.uz/t/BtHBcmo9ftHcLGaCZ2kXGQ/e/1781695538/1211/index.m3u8
+#EXTINF:-1,Biz Cinema
+https://stream9.itv.uz/t/_tavG1OS6nVsWHXfWr7DBA/e/1781639147/1213/index.m3u8
+#EXTINF:-1,Gold Television
+https://stream9.itv.uz/t/TKgQ8DNw85L1ZKE3hVDGZg/e/1781506095/4007/index.m3u8
+#EXTINF:-1,Ruxsor TV
+https://stream9.itv.uz/t/_4kgnZaUmyZy0jbuFM9z8A/e/1781506095/4008/index.m3u8
+#EXTINF:-1,Nurafshon TV
+https://stream9.itv.uz/t/HvhDEmc0nHSxoeedKQ1edw/e/1781506096/1220/index.m3u8
+#EXTINF:-1,Kinoteatr HD
+https://stream9.itv.uz/t/ZqViD7psnZMb3F_X_zh9KQ/e/1781506090/1009/index.m3u8
+#EXTINF:-1,Vodiy TV
+https://stream9.itv.uz/t/Fh5YQpmPn5S9y_nHbI9vWw/e/1781506108/4012/index.m3u8
+#EXTINF:-1,Shifo TV
+https://stream9.itv.uz/t/p2tyceLc5rHwDFI0hcxIRg/e/1781506109/1469/index.m3u8
+#EXTINF:-1,TTV
+https://stream9.itv.uz/t/T3JqXP6ZoYsOfHNFDytAfw/e/1781506111/1494/index.m3u8
+#EXTINF:-1,TTV Kino
+https://stream9.itv.uz/t/NXZuENHkXyZGHnpx7hAyJA/e/1781506112/1486/index.m3u8
+#EXTINF:-1,Jizzax TV 2
+https://stream9.itv.uz/t/28qx0fqzsQngR0hqEg2pqQ/e/1781506114/1488/index.m3u8
+#EXTINF:-1,ishonch TV
+https://stream9.itv.uz/t/MtxrDrHkRwxwJddMahTY7Q/e/1781506115/1489/index.m3u8
+#EXTINF:-1,Istiqlol TV
+https://stream9.itv.uz/t/JI1HQG7nbGvtu4Z35UXtug/e/1781502805/1283/index.m3u8
+#EXTINF:-1,Ellikqala TV
+https://stream9.itv.uz/t/Fynb-WG6B3cR1aaN1k6AFw/e/1781506116/1495/index.m3u8
+#EXTINF:-1,8TV
+https://stream9.itv.uz/t/sXkVR2i7VKS8YAlT8G3UIQ/e/1781506116/1496/index.m3u8
+#EXTINF:-1,Amudaryo TV
+https://stream9.itv.uz/t/8d3ybuC4_wn9MZsNxKRSkg/e/1781506117/1491/index.m3u8
+#EXTINF:-1,Nasaf TV
+https://stream9.itv.uz/t/_ZthqXIL7rGXPNtY0hocCA/e/1781506118/1492/index.m3u8
+#EXTINF:-1,Jaslar TV
+https://stream9.itv.uz/t/2ZhnWYs1wokg8cQfdj5LKg/e/1781506119/1490/index.m3u8
+#EXTINF:-1,Muloqot TV
+https://stream9.itv.uz/t/ngsU65J335UA6c7pHPcBHA/e/1781506120/1285/index.m3u8
+#EXTINF:-1,Makon TV HD
+https://stream9.itv.uz/t/I92Ah0Dz0r42LjI2qCNeNg/e/1781506121/1497/index.m3u8
+#EXTINF:-1,Farovon Yurt
+https://stream9.itv.uz/t/i4ivcmtZR452wz34xvnJCA/e/1781506122/1301/index.m3u8
+#EXTINF:-1,Denov TV
+https://stream9.itv.uz/t/v1N5N4gYUMUnaRDblsYVxA/e/1781506123/1499/index.m3u8
+#EXTINF:-1,HayotTV
+https://stream9.itv.uz/t/o5jbmh2RR6YP3lQqZufIFQ/e/1782421113/1064/index.m3u8
+#EXTINF:-1,Andijon
+https://stream9.itv.uz/t/Ky2vAI5wt_M4YhJWNTuWwQ/e/1781506097/1457/index.m3u8
+#EXTINF:-1,Fargʻona
+https://stream9.itv.uz/t/p6EM5DSqO8jWRtE_JSNP5g/e/1781506098/1458/index.m3u8
+#EXTINF:-1,Navoiy
+https://stream9.itv.uz/t/nAEMcY-AqJTDGcuImiEaSg/e/1781506099/1460/index.m3u8
+#EXTINF:-1,Qashqadaryo
+https://stream9.itv.uz/t/1VK_fq60U9tJEJoTGA8q2A/e/1781506100/1461/index.m3u8
+#EXTINF:-1,Sirdaryo
+https://stream9.itv.uz/t/8jalrOPbyTXwUo_P2Z5IFQ/e/1781506101/1462/index.m3u8
+#EXTINF:-1,Surxondaryo
+https://stream9.itv.uz/t/DcLHK3_xZiwhAblj_EPkbA/e/1781506102/1463/index.m3u8
+#EXTINF:-1,Xorazm
+https://stream9.itv.uz/t/-_Y7cjqgRxJCIMgEiOTZDA/e/1781506103/1464/index.m3u8
+#EXTINF:-1,Jizzax
+https://stream9.itv.uz/t/wrfz2ef-QfJqcLe8r58CbA/e/1781506104/1465/index.m3u8
+#EXTINF:-1,Namangan
+https://stream9.itv.uz/t/lrr7q_eYt3Fr0TQ65-iXtw/e/1781506105/1466/index.m3u8
+#EXTINF:-1,Qaraqalpaqstan
+https://stream9.itv.uz/t/HAQFk3tPOrj36GMhGhu5AA/e/1781506105/1467/index.m3u8
+#EXTINF:-1,Buxoro
+https://stream9.itv.uz/t/UmPvnl7BXyxxTNbxXFAIvg/e/1781506106/1459/index.m3u8
+#EXTINF:-1,Samarqand
+https://stream9.itv.uz/t/LICLhOFyDjB89bto06PHDg/e/1781506107/1468/index.m3u8
+#EXTINF:-1,Renessans TV
+https://stream9.itv.uz/t/XfX8etAIqoEEi3z8S4mPDg/e/1781506084/1221/index.m3u8
+#EXTINF:-1,MYDAYTV
+https://stream9.itv.uz/t/ol5iRDqX0zaHDeLI5pT8rQ/e/1781633048/1265/index.m3u8
+#EXTINF:-1,DasturxonTV
+https://stream9.itv.uz/t/91rfVNaTXi6bo15Zh9wLSg/e/1781506085/1206/index.m3u8
+#EXTINF:-1,Madaniyat va Marifat
+https://stream9.itv.uz/t/rtrFC7Qk3k1BwZJ5c8mQ0w/e/1781506088/1005/index.m3u8
+#EXTINF:-1,Mahalla
+https://stream9.itv.uz/t/XSE_fmsH1u3_2QX0dodC8w/e/1781506089/1013/index.m3u8
+#EXTINF:-1,O'zbekiston tarixi FHD
+https://stream9.itv.uz/t/i9-P7d4Oqq-OzurnrePXgg/e/1781506091/1209/index.m3u8
+#EXTINF:-1,Dunyo bo`ylab
+https://stream9.itv.uz/t/CRqoLpFtyqBfisBZnbr7RA/e/1781506092/1006/index.m3u8
+#EXTINF:-1,Uzreport HD
+https://stream9.itv.uz/t/SmxSgybjPww0wuv1GUy9vA/e/1781506093/1015/index.m3u8
+#EXTINF:-1,Mimi TV
+https://stream9.itv.uz/t/HpU1hNp8tQrplnhvyrzsxw/e/1789994801/4006/index.m3u8
+#EXTINF:-1,Bolajon
+https://stream9.itv.uz/t/Ja1WgcvO1xRCPm9FPJ8OQw/e/1781506086/1007/index.m3u8
+#EXTINF:-1,Aqlvoy
+https://stream9.itv.uz/t/1nyTArGhgIOVxZeyxb7L3A/e/1781506087/1205/index.m3u8
+#EXTINF:-1,iTV Kids
+https://stream9.itv.uz/t/sbHvOAlIff8eiHtfsF4Jmw/e/1782668154/1034/index.m3u8
+#EXTINF:-1,Мульт ТВ
+https://stream9.itv.uz/t/tdAkGqO-AzY6j2YE1Yk_rw/e/1782668206/1246/index.m3u8
+#EXTINF:-1,Мультиландия
+https://stream9.itv.uz/t/Fpb00auzq3BF3k0f4pMx9A/e/1782668225/1440/index.m3u8
+#EXTINF:-1,Setanta Sports 1
+https://stream9.itv.uz/t/2WzgFqtLGJLUl_tHYWRV1g/e/1782963648/1263/index.m3u8
+#EXTINF:-1,Setanta Sports 2
+https://stream9.itv.uz/t/npX7sJI3QIYcJ-tcOW3C-g/e/1782964558/1264/index.m3u8
+#EXTINF:-1,Sport TV
+https://stream9.itv.uz/t/s-h_eJcxHPNAlMQ1i1YiiA/e/1763668641/1004/index.m3u8
+#EXTINF:-1,Futbol TV
+https://stream9.itv.uz/t/cil3xRcQloAo-4d8oS5TtQ/e/1763668641/1010/index.m3u8
+#EXTINF:-1,Первый канал HD
+https://stream9.itv.uz/t/brkBGhrD0PwwIjwbl-xD_A/e/1782598372/1214/index.m3u8
+#EXTINF:-1,Первый канал
+https://stream9.itv.uz/t/9R1awGwnjN8Q8SX5zbSglQ/e/1782598359/1019/index.m3u8
+#EXTINF:-1,Россия 1
+https://stream9.itv.uz/t/Rp8ijqL2h1bQd30TcMw7AA/e/1782598387/1020/index.m3u8
+#EXTINF:-1,НТВ
+https://stream9.itv.uz/t/1LiZcUbPhCpDL1aLEmaJRQ/e/1782598593/1023/index.m3u8
+#EXTINF:-1,Россия 24
+https://stream9.itv.uz/t/e0yIFTa8YJts-e7vHSMktg/e/1782598606/1021/index.m3u8
+#EXTINF:-1,EuroNews
+https://stream9.itv.uz/t/XGPSh0uV2PO8T-Engb1T_A/e/1782598618/1024/index.m3u8
+#EXTINF:-1,Россия Культура
+https://stream9.itv.uz/t/g6aGVJIC3pWZpxXP-J84uw/e/1782668708/1048/index.m3u8
+#EXTINF:-1,ТВЦ
+https://stream9.itv.uz/t/299BQYumpzjdXI_OojmJqw/e/1782598637/1025/index.m3u8
+#EXTINF:-1,МИР
+https://stream9.itv.uz/t/xIlyTvoBaL_4xYU8g9pSrw/e/1782668038/1218/index.m3u8
+#EXTINF:-1,МИР 24
+https://stream9.itv.uz/t/XxDsLAqV95qyG2x2GgMIrw/e/1782668104/1219/index.m3u8
+#EXTINF:-1,Хабар 24 KZ
+https://stream9.itv.uz/t/-o1z0Y1lSUB3k4xFFUEkYA/e/1782668124/1408/index.m3u8
+#EXTINF:-1,Звезда
+https://stream9.itv.uz/t/TPPCPit6i8s7_VqYLt_Vmw/e/1782668632/1050/index.m3u8
+#EXTINF:-1,Т24
+https://stream9.itv.uz/t/gD4qwd1Pnv6Nh5dnR6-B3Q/e/1782668651/1037/index.m3u8
+#EXTINF:-1,ТВ3
+https://stream9.itv.uz/t/i8M0ZlaI_irF2p3E6MWk9A/e/1782675381/1435/index.m3u8
+#EXTINF:-1,Сарафан
+https://stream9.itv.uz/t/rMXTwxceJDPy4Bn43N4hsQ/e/1782675412/1249/index.m3u8
+#EXTINF:-1,ТНВ
+https://stream9.itv.uz/t/ifwxidF6gycGne4TVzY2Pg/e/1782674860/1062/index.m3u8
+#EXTINF:-1,Кинопремьера
+https://stream9.itv.uz/t/Th8qoLQNTawPWoVZeGuXvg/e/1782594288/1207/index.m3u8
+#EXTINF:-1,Кинохит
+https://stream9.itv.uz/t/Z1bukVSRp7xs64luDMJlDA/e/1782590943/1055/index.m3u8
+#EXTINF:-1,Киносемья
+https://stream9.itv.uz/t/e869GuJRqT9Dw6jGDkcZ4w/e/1782594400/1234/index.m3u8
+#EXTINF:-1,Киномикс
+https://stream9.itv.uz/t/x2j5tW8eoBjPuGTcaBclNA/e/1782594447/1233/index.m3u8
+#EXTINF:-1,Индийское кино
+https://stream9.itv.uz/t/Ohm50mVQKWbnSRf2hyqNfQ/e/1782594485/1060/index.m3u8
+#EXTINF:-1,Мужское кино
+https://stream9.itv.uz/t/yw2jVtjB4Si-3_vPUXs_1Q/e/1782594501/1237/index.m3u8
+#EXTINF:-1,Родное Кино
+https://stream9.itv.uz/t/7h5ShRMmOswH5-F1NdSCAw/e/1782594320/1052/index.m3u8
+#EXTINF:-1,Наше Новое Кино
+https://stream9.itv.uz/t/brZlrz1cca0PgK9UyXqetQ/e/1782594353/1051/index.m3u8
+#EXTINF:-1,Киносерия HD
+https://stream9.itv.uz/t/obG3q8bb_sa0SR6dy1pUpQ/e/1782594374/1235/index.m3u8
+#EXTINF:-1,Киносвидание
+https://stream9.itv.uz/t/mD2kiHWzESYxSFjqr6ncGA/e/1782594428/1203/index.m3u8
+#EXTINF:-1,Кинокомедия
+https://stream9.itv.uz/t/_FBwHlyUtG9lb6YaV-K-8A/e/1782594467/1232/index.m3u8
+#EXTINF:-1,viju TV1000
+https://stream9.itv.uz/t/g-CclOm3xRuLfLuHyRr1Ig/e/1782598115/1058/index.m3u8
+#EXTINF:-1,viju TV 1000 русское
+https://stream9.itv.uz/t/I2iQnOApytlcNot1pcJp9w/e/1782598134/1059/index.m3u8
+#EXTINF:-1,viju TV1000 Action
+https://stream9.itv.uz/t/LpgoCKRn-4qE3EELImTkYA/e/1782598150/1225/index.m3u8
+#EXTINF:-1,viju Comedy
+https://stream9.itv.uz/t/oHfAIzDFGxtNbFxaWA48rw/e/1782598185/1293/index.m3u8
+#EXTINF:-1,viju Serial
+https://stream9.itv.uz/t/JqXOlGgc6_xUWjdLOhhWCw/e/1782598201/1295/index.m3u8
+#EXTINF:-1,viju Premiere
+https://stream9.itv.uz/t/uVHaXZLs-9fGB7Ys1awFog/e/1782598263/1294/index.m3u8
+#EXTINF:-1,Кинопоказ
+https://stream9.itv.uz/t/xryt-ikGmTln5OyVFxZJ2g/e/1782598072/1057/index.m3u8
+#EXTINF:-1,Cinema
+https://stream9.itv.uz/t/BAWPjDtlI49W4opxtD6Tqw/e/1782598101/1227/index.m3u8
+#EXTINF:-1,Hollywood
+https://stream9.itv.uz/t/CPClkLMT5rrUg8KIybvaHg/e/1782598171/1443/index.m3u8
+#EXTINF:-1,Bollywood
+https://stream9.itv.uz/t/00FjRVUwlW6v9Y3s7zDqpw/e/1782598296/1444/index.m3u8
+#EXTINF:-1,Дорама
+https://stream9.itv.uz/t/UQF26t3LnJS8OI8sKPI7pA/e/1782598311/1273/index.m3u8
+#EXTINF:-1,Дом кино
+https://stream9.itv.uz/t/qSPVqhTKpsj4F0P904GrpA/e/1782598325/1054/index.m3u8
+#EXTINF:-1,Ретро
+https://stream9.itv.uz/t/rvRb7eJDBAAUyhrwvaeRvg/e/1782598338/1047/index.m3u8
+#EXTINF:-1,viju Sport
+https://stream9.itv.uz/t/9XpMlpnaW4ebbAUb9o3MkQ/e/1782675026/1229/index.m3u8
+#EXTINF:-1,МАТЧ! Планета
+https://stream9.itv.uz/t/CU4s1T2AHPyKFLT8H9Q7UA/e/1782675206/1243/index.m3u8
+#EXTINF:-1,КХЛ
+https://stream9.itv.uz/t/l_XM4JM300u4ixsoNPLWQQ/e/1782675219/1422/index.m3u8
+#EXTINF:-1,MMA-TV
+https://stream9.itv.uz/t/1oUIHcoNcW177SHlfyxkXg/e/1782675231/1226/index.m3u8
+#EXTINF:-1,Точка Отрыва
+https://stream9.itv.uz/t/TKopsmsli0mkiIQY1E6wHA/e/1782675256/1280/index.m3u8
+#EXTINF:-1,Trace Sport Stars HD
+https://stream9.itv.uz/t/Q_CgzZRPXDl08cg5eSJ59w/e/1782675287/1274/index.m3u8
+#EXTINF:-1,Eurosport 1 HD
+https://stream9.itv.uz/t/yjQbe/e/1782675305/1040/index.m3u8
+#EXTINF:-1,National Geoeraphic FHD
+https://stream9.itv.uz/t/xFanmnXqOnBJHWIjOlEnoQ/e/1782674439/1041/index.m3u8
+#EXTINF:-1,Nat Geo Wild FHD
+https://stream9.itv.uz/t/XeNSkg0UxWo0SqCTjTuOrA/e/1782674452/1042/index.m3u8
+#EXTINF:-1,Animal Planet FHD
+https://stream9.itv.uz/t/Tm5hf_yMvCaqjGR6R1eoSg/e/1782674464/1043/index.m3u8
+#EXTINF:-1,Охота и рыбалка
+https://stream9.itv.uz/t/PtLG0kLyLrpa1xW2iew7ag/e/1782674476/1038/index.m3u8
+#EXTINF:-1,Zooпарк
+https://stream9.itv.uz/t/7ODn9LrX_U5U8qWFv29ZNg/e/1782674492/1417/index.m3u8
+#EXTINF:-1,охотник и рыболов
+https://stream9.itv.uz/t/-Rle89atHsXGQOeUQ1bnrg/e/1782674505/1413/index.mpd?ip=198.163.193.147
+#EXTINF:-1,Наша сибирь
+https://stream9.itv.uz/t/fjfAwI8qMeDJ36mqTlrgXQ/e/1782674521/1424/index.m3u8
+#EXTINF:-1,В мире животных
+https://stream9.itv.uz/t/YJ0ngVz09W1J5CQ9Yr8NbA/e/1782674540/1404/index.m3u8
+#EXTINF:-1,Домашние Животные
+https://stream9.itv.uz/t/pSATfo4tyJGtC19HfJ9CjA/e/1782674613/1426/index.m3u8
+#EXTINF:-1,Viasat Nature FHD
+https://stream9.itv.uz/t/zekpRNCLj-j1BZHMHILVtw/e/1782674637/1228/index.m3u8
+#EXTINF:-1,Живая планета
+https://stream9.itv.uz/t/TCFbFj4UWqbQR6X66bbRjA/e/1782674657/1250/index.m3u8
+#EXTINF:-1,Живая природа
+https://stream9.itv.uz/t/G74NhMcdqegJEGJAX4GAbQ/e/1782674674/1411/index.m3u8
+#EXTINF:-1,Усадьба
+https://stream9.itv.uz/t/U_E_vEHJBUW6ccUe1sziag/e/1782674713/1427/index.m3u8
+#EXTINF:-1,Загородный
+https://stream9.itv.uz/t/_vDl0zLjs_Nz_HEKZb3ztA/e/1782674732/1044/index.m3u8
+#EXTINF:-1,Моя Планета
+https://stream9.itv.uz/t/ATr6i16OLedZGZF1pTZquw/e/1782674746/1247/index.m3u8
+#EXTINF:-1,Дикий
+https://stream9.itv.uz/t/Fz5bXjln4EyNafqoFH8L-g/e/1782674966/2039/index.m3u8
+#EXTINF:-1,Дикая охота
+https://stream9.itv.uz/t/pOSmQ99uV_AcOFfpvrQhGg/e/1782674980/1503/index.m3u8
+#EXTINF:-1,Дикая рыбалка
+https://stream9.itv.uz/t/WlXUJZkivfz8O5FrUtHS2w/e/1782674993/2040/index.m3u8
+#EXTINF:-1,Discovery FHD
+https://stream9.itv.uz/t/9FZGbC9Ot9yWCgHYLK0ikg/e/1782674379/1039/index.m3u8
+#EXTINF:-1,Viasat History
+https://stream9.itv.uz/t/SnNBNuJ6dcYedIdoSvePrA/e/1782674313/1046/index.m3u8
+#EXTINF:-1,365 дней
+https://stream9.itv.uz/t/zEAe_GYUA7XOK3O9IsVkcA/e/1782674331/1242/index.m3u8
+#EXTINF:-1,История
+https://stream9.itv.uz/t/sKgitWOSRbKU22HQy0PIMw/e/1782674349/1266/index.m3u8
+#EXTINF:-1,Viasat Explore
+https://stream9.itv.uz/t/1iDBWdftq-1XTV_F83wqOw/e/1782674364/1045/index.m3u8
+#EXTINF:-1,Кухня
+https://stream9.itv.uz/t/huAjKYC8zAfebdKDeJRuVA/e/1782668723/1236/index.m3u8
+#EXTINF:-1,Доктор
+https://stream9.itv.uz/t/t7iOMGUk6EqiBZAMKivWLQ/e/1782674233/1474/index.m3u8
+#EXTINF:-1,Insight TV
+https://stream9.itv.uz/t/Pm9CvZbMFyJ6Q45RbK9msQ/e/1782674248/1416/index.m3u8
+#EXTINF:-1,Арсенал ТВ
+https://stream9.itv.uz/t/Ysv9YyCwwf_HfiDNiPFgyA/e/1782674297/1414/index.m3u8
+#EXTINF:-1,Наука ТВ
+https://stream9.itv.uz/t/MaXZ2WAWdP-vYJX3sRrA4g/e/1782674391/1248/index.m3u8
+#EXTINF:-1,Вопросы и Ответы
+https://stream9.itv.uz/t/rPJRwj4IyLf-aNk3WIlbEw/e/1782674405/1429/index.m3u8
+#EXTINF:-1,Космический
+https://stream9.itv.uz/t/RQ3c7HxgI8eRVKx1vWq6mg/e/1782674418/1415/index.m3u8
+#EXTINF:-1,Здоровое ТВ
+https://stream9.itv.uz/t/A1Am7eENDiZDbpr5meiUMg/e/1782674755/1428/index.m3u8
+#EXTINF:-1,ЖИВИ
+https://stream9.itv.uz/t/dImqrFIaBBF8CB1eqQoyGQ/e/1782674778/1419/index.m3u8
+#EXTINF:-1,Живи активно
+https://stream9.itv.uz/t/dKdvNg7F-LEPo0QNkZdblA/e/1782674816/1405/index.m3u8
+#EXTINF:-1,Life HD
+https://stream9.itv.uz/t/aD780Gd2me8_B7ag7UTtLA/e/1782674793/1222/index.m3u8
+#EXTINF:-1,Приключения
+https://stream9.itv.uz/t/w_4tDzfqeZ54_VQkLdMIUw/e/1782674831/1420/index.m3u8
+#EXTINF:-1,Глазами туриста
+https://stream9.itv.uz/t/pzCl8lt1lhaLGWvD5ikQvg/e/1782674845/1423/index.m3u8
+#EXTINF:-1,Телекафе
+https://stream9.itv.uz/t/vp2mDPS8hsSIOjarcN5hhA/e/1782675396/1035/index.m3u8
+#EXTINF:-1,Точка отрыва
+https://stream9.itv.uz/t/j0LoE3Czdhwxdm1wxPcJ5Q/e/1782675275/1031/index.m3u8
+#EXTINF:-1,Авто плюс
+https://stream9.itv.uz/t/MmX0zZNzFrbY4qRQE3Yhmg/e/1782675425/1036/index.m3u8
+#EXTINF:-1,Авто24
+https://stream9.itv.uz/t/MmX0zZNzFrbY4qRQE3Yhmg/e/1782675425/1036/index.m3u8
+#EXTINF:-1,Драйв
+https://stream9.itv.uz/t/NQ47nEbz5Dl9HuzicsC5fg/e/1782675456/1421/index.m3u8
+#EXTINF:-1,Fashion TV
+https://stream9.itv.uz/t/0Z6CwjH7neRPD9hqgUztdg/e/1782675472/1053/index.m3u8
+#EXTINF:-1,Nickelodeon FHD
+https://stream9.itv.uz/t/Qk3h3UI2ymNM4LUD4wesWQ/e/1782668244/1500/index.m3u8
+#EXTINF:-1,Nickelodeon SD
+https://stream9.itv.uz/t/OgQyUcWR0uvo2j_Gf7wk0w/e/1782668269/1506/index.m3u8
+#EXTINF:-1,Nick.Jr
+https://stream9.itv.uz/t/dqD8UNdn_1uNRtcUqCFXEw/e/1782668302/1501/index.m3u8
+#EXTINF:-1,NickToons
+https://stream9.itv.uz/t/rhq20aSqpcLpBaeUmdN5SQ/e/1782668360/1502/index.m3u8
+#EXTINF:-1,Da Vinci
+https://stream9.itv.uz/t/FOmJv_kN5fuM815VU6Wy6w/e/1782668376/1231/index.m3u8
+#EXTINF:-1,В гостях у сказки
+https://stream9.itv.uz/t/t1JzP_KrryUIS4g0iPbaXw/e/1782668395/1270/index.m3u8
+#EXTINF:-1,Уникум
+https://stream9.itv.uz/t/Ur3SEV3F-2qu8-RqCKGDSA/e/1782668416/1033/index.m3u8
+#EXTINF:-1,Капитан фантастика
+https://stream9.itv.uz/t/yLLYCEmb137NVS5H_E-0Ig/e/1782668434/1406/index.m3u8
+#EXTINF:-1,Мама
+https://stream9.itv.uz/t/Bm6KBabX5bZ4UeFC2JnmNw/e/1782668470/1244/index.m3u8
+#EXTINF:-1,Рижий
+https://stream9.itv.uz/t/tDmijj-j4fX08nd70DYQYw/e/1782668486/1407/index.m3u8
+#EXTINF:-1,Смайл ТВ
+https://stream9.itv.uz/t/bTJiu4qZNBRsDDXhj_goeg/e/1782668504/1296/index.m3u8
+#EXTINF:-1,DuckTV HD
+https://stream9.itv.uz/t/2VVZU6cAgRv69YbCw9SiBg/e/1782668527/1271/index.m3u8
+#EXTINF:-1,TiJi
+https://stream9.itv.uz/t/DBLDBavhC4BNpL8K3Pj-fA/e/1782668576/1441/index.m3u8
+#EXTINF:-1,Gulli Girl
+https://stream9.itv.uz/t/1-Sk61VpaHR4LvWgKpc6iw/e/1782668600/1445/index.m3u8
