@@ -1,155 +1,136 @@
 #EXTM3U
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="AndijonMTRKi",Andijon MTRK (576i)
-https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Aqlvoyi",Aqlvoy
-https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZCinemai",BIZ Cinema (1080p)
-https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZCinemai",BIZ Cinema
-https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZMusici",BIZ Music (1080p)
-https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZMusici",BIZ Music
-https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZTVi",BIZ TV (1080p)
-https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BIZTVi",BIZ TV
-https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Bolajoni",Bolajon (576p)
-https://stream8.cinerama.uz/1007/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="BuxoroMTRKi",Buxoro MTRK (720p)
-https://stream8.cinerama.uz/1459/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="CheksizTVi",Cheksiz TV
-https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="DasturxonTVi",Dasturxon TV (576p)
-https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Dunyoboylabi",Dunyo bo'ylab (1080p)
-https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="FargonaMTRKi",Farg'ona MTRK
-https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="FTVi",FTV (576p)
-https://stream8.cinerama.uz/1018/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Kinoteatri",Kinoteatr (1080p)
-https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Madaniyatvamarifati",Madaniyat va ma'rifat (576p)
-https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Mahallai",Mahalla (576p)
-https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="MakonTVi",Makon TV (576i)
-https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Milliyi",Milliy (1080p)
-https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Milliyi",Milliy (480p) [Not 24/7]
-http://milliy.tv/hls/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="MY5i",MY5 (1080p)
-https://st.my5.media/hls/hd/index.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="MY5i",MY5 (576p)
-https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Navoi",Navo (576p)
-https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="NavoiyMTRKi",Navoiy MTRK (576i)
-https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="NurafshonTVi",Nurafshon TV
-https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Ozbekistoni",O'zbekiston (576p)
-https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Ozbekiston24i",O'zbekiston 24 (1080p)
-https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="OzbekistonTarixii",O'zbekiston Tarixi (1080p)
-https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Qaraqalpaqstani",Qaraqalpaqstan (720p)
-https://stream8.cinerama.uz/1467/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="RenessansTVi",Renessans TV (576p)
-https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="SevimliTVi",Sevimli TV (1080p)
-https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Sporti",Sport
-https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="TaraqqiyotTVi",Taraqqiyot TV
-https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Toshkenti",Toshkent (576p)
-https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="UzReportTVi",UzReport TV (1080p)
-https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="Yoshlari",Yoshlar (1080p)
-https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="O'zbekiston" tvg-id="ZorTVi",Zo'r TV (576p)
-https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
-#EXTM3U
-#EXTINF:-1 tvg-id="Aqlvoy.uz@SD",Aqlvoy
-https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="BIZCinema.uz@SD",BIZ Cinema (1080p)
-https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
-#EXTINF:-1 tvg-id="BIZCinema.uz@SD",BIZ Cinema
-https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="BIZMusic.uz@SD",BIZ Music (1080p)
-https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
-#EXTINF:-1 tvg-id="BIZMusic.uz@SD",BIZ Music
-https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="BIZTV.uz@SD",BIZ TV (1080p)
-https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8
-#EXTINF:-1 tvg-id="BIZTV.uz@SD",BIZ TV
-https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Bolajon.uz@SD",Bolajon (576p)
-https://stream8.cinerama.uz/1007/playlist.m3u8
-#EXTINF:-1 tvg-id="CheksizTV.uz@SD",Cheksiz TV
-https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DasturxonTV.uz@SD",Dasturxon TV (576p)
-https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Dunyoboylab.uz@SD",Dunyo bo'ylab (1080p)
-https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="FargonaMTRK.uz@SD",Farg'ona MTRK
-https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="FTV.uz@SD",FTV (576p)
-https://stream8.cinerama.uz/1018/playlist.m3u8
-#EXTINF:-1 tvg-id="FutbolTV.uz@HD",Futbol TV (1080p)
-http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Kinoteatr.uz@SD",Kinoteatr (1080p)
-https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Madaniyatvamarifat.uz@SD",Madaniyat va ma'rifat (576p)
-https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Mahalla.uz@SD",Mahalla (576p)
-https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="MakonTV.uz@SD",Makon TV (576i)
-https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Milliy.uz@SD",Milliy (1080p)
-https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Milliy.uz@SD",Milliy (480p) [Not 24/7]
-http://milliy.tv/hls/index.m3u8
-#EXTINF:-1 tvg-id="MuzTVUzbekistan.uz@SD",Muz TV Uzbekistan
-https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="MY5.uz@SD",MY5 (576p)
-https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Navo.uz@SD",Navo (576p)
-https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="NavoiyMTRK.uz@SD",Navoiy MTRK (576i)
-https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="NurafshonTV.uz@SD",Nurafshon TV
-https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Ozbekiston.uz@SD",O'zbekiston (576p)
-https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Ozbekiston24.uz@SD",O'zbekiston 24 (1080p)
-https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="OzbekistonTarixi.uz@SD",O'zbekiston Tarixi (1080p)
-https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Qaraqalpaqstan.uz@SD",Qaraqalpaqstan (720p)
-https://stream8.cinerama.uz/1467/playlist.m3u8
-#EXTINF:-1 tvg-id="RenessansTV.uz@SD",Renessans TV (576p)
-https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="SevimliTV.uz@SD",Sevimli TV (1080p)
-https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport.uz@SD",Sport
-https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TaraqqiyotTV.uz@SD",Taraqqiyot TV
-https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Toshkent.uz@SD",Toshkent (576p)
-https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="UzReportTV.uz@SD",UzReport TV (1080p)
-https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Yoshlar.uz@SD",Yoshlar (1080p)
-https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="ZorTV.uz@SD",Zo'r TV (576p)
-https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Oʻzbekiston
+https://stream9.itv.uz/t/3vhbCIMcZ21_V4MiBbxcbw/e/1781506074/1001/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Yoshlar
+https://stream9.itv.uz/t/lFs7C7maw1GNt3b3RpaPOA/e/1781506075/1002/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Toshkent
+https://stream9.itv.uz/t/nBOiY1CpHO_BzHsfSqe9vw/e/1781506076/1003/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",O'zbekiston 24 HD
+https://stream9.itv.uz/t/5Dd4A3Ew99sgCCXUcELIyg/e/1781506077/1011/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Zoʻr TV FHD
+https://stream9.itv.uz/t/1qAVCqVc7Znao8SEscO8Xw/e/1781506070/1286/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Zoʻr TV HD
+https://stream9.itv.uz/t/6j7-xwBT2Hh9Z13hvPByIg/e/1772438057/1016/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Milliy TV HD
+https://stream9.itv.uz/t/uf8pqYpODTsU9LeSLJM2LQ/e/1781506078/1014/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Milliy SD
+https://stream9.itv.uz/t/s13y0qrd8H01OfMip1tYmw/e/1781506078/1216/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",MY5 HD
+https://stream9.itv.uz/t/8iMuKiG2jLd7LrOvyLBDbA/e/1781506079/1012/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",MY5 SD
+https://stream9.itv.uz/t/FIIkKliNYx7OWjvayS6OPg/e/1781506080/1217/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Sevimli TV FHD
+https://stream9.itv.uz/t/FJI3IT9NS36pY8tNSLspDQ/e/1781537776/1056/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",iTV Cinema
+https://stream9.itv.uz/t/tVToB-pcFZogDgeUmQ8abA/e/1781506068/4000/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Retro TV
+https://stream9.itv.uz/t/JvYN7n2pEkBi67vb1qsleg/e/1781639136/1290/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Qiziq TV
+https://stream9.itv.uz/t/55b9wlHXkfjnxumRTyAQPQ/e/1781501113/1291/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Taraqqiyot TV
+https://stream9.itv.uz/t/MOvMsxKlE6Mahg_XpQ4gYg/e/1781506094/1204/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",S-Ikbol
+https://stream9.itv.uz/t/JoFxknXKABK3V4ujyd5Ykw/e/1781639145/1282/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",NTV
+https://stream9.itv.uz/t/zUhK6l0lQ6zqYXPI07SQJw/e/1781639149/1284/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Lux TV
+https://stream9.itv.uz/t/dvzekuIjtSlIE9UxuUvP6A/e/1781639146/1210/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Biz TV
+https://stream9.itv.uz/t/BtHBcmo9ftHcLGaCZ2kXGQ/e/1781695538/1211/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Biz Cinema
+https://stream9.itv.uz/t/_tavG1OS6nVsWHXfWr7DBA/e/1781639147/1213/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Gold Television
+https://stream9.itv.uz/t/TKgQ8DNw85L1ZKE3hVDGZg/e/1781506095/4007/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Ruxsor TV
+https://stream9.itv.uz/t/_4kgnZaUmyZy0jbuFM9z8A/e/1781506095/4008/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Nurafshon TV
+https://stream9.itv.uz/t/HvhDEmc0nHSxoeedKQ1edw/e/1781506096/1220/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Kinoteatr HD
+https://stream9.itv.uz/t/ZqViD7psnZMb3F_X_zh9KQ/e/1781506090/1009/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Vodiy TV
+https://stream9.itv.uz/t/Fh5YQpmPn5S9y_nHbI9vWw/e/1781506108/4012/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Shifo TV
+https://stream9.itv.uz/t/p2tyceLc5rHwDFI0hcxIRg/e/1781506109/1469/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",TTV
+https://stream9.itv.uz/t/T3JqXP6ZoYsOfHNFDytAfw/e/1781506111/1494/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",TTV Kino
+https://stream9.itv.uz/t/NXZuENHkXyZGHnpx7hAyJA/e/1781506112/1486/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Jizzax TV 2
+https://stream9.itv.uz/t/28qx0fqzsQngR0hqEg2pqQ/e/1781506114/1488/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",ishonch TV
+https://stream9.itv.uz/t/MtxrDrHkRwxwJddMahTY7Q/e/1781506115/1489/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Istiqlol TV
+https://stream9.itv.uz/t/JI1HQG7nbGvtu4Z35UXtug/e/1781502805/1283/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Ellikqala TV
+https://stream9.itv.uz/t/Fynb-WG6B3cR1aaN1k6AFw/e/1781506116/1495/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",8TV
+https://stream9.itv.uz/t/sXkVR2i7VKS8YAlT8G3UIQ/e/1781506116/1496/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Amudaryo TV
+https://stream9.itv.uz/t/8d3ybuC4_wn9MZsNxKRSkg/e/1781506117/1491/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Nasaf TV
+https://stream9.itv.uz/t/_ZthqXIL7rGXPNtY0hocCA/e/1781506118/1492/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Jaslar TV
+https://stream9.itv.uz/t/2ZhnWYs1wokg8cQfdj5LKg/e/1781506119/1490/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Muloqot TV
+https://stream9.itv.uz/t/ngsU65J335UA6c7pHPcBHA/e/1781506120/1285/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Makon TV HD
+https://stream9.itv.uz/t/I92Ah0Dz0r42LjI2qCNeNg/e/1781506121/1497/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Farovon Yurt
+https://stream9.itv.uz/t/i4ivcmtZR452wz34xvnJCA/e/1781506122/1301/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Denov TV
+https://stream9.itv.uz/t/v1N5N4gYUMUnaRDblsYVxA/e/1781506123/1499/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",HayotTV
+https://stream9.itv.uz/t/o5jbmh2RR6YP3lQqZufIFQ/e/1782421113/1064/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Andijon
+https://stream9.itv.uz/t/Ky2vAI5wt_M4YhJWNTuWwQ/e/1781506097/1457/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Fargʻona
+https://stream9.itv.uz/t/p6EM5DSqO8jWRtE_JSNP5g/e/1781506098/1458/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Navoiy
+https://stream9.itv.uz/t/nAEMcY-AqJTDGcuImiEaSg/e/1781506099/1460/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Qashqadaryo
+https://stream9.itv.uz/t/1VK_fq60U9tJEJoTGA8q2A/e/1781506100/1461/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Sirdaryo
+https://stream9.itv.uz/t/8jalrOPbyTXwUo_P2Z5IFQ/e/1781506101/1462/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Surxondaryo
+https://stream9.itv.uz/t/DcLHK3_xZiwhAblj_EPkbA/e/1781506102/1463/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Xorazm
+https://stream9.itv.uz/t/-_Y7cjqgRxJCIMgEiOTZDA/e/1781506103/1464/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Jizzax
+https://stream9.itv.uz/t/wrfz2ef-QfJqcLe8r58CbA/e/1781506104/1465/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Namangan
+https://stream9.itv.uz/t/lrr7q_eYt3Fr0TQ65-iXtw/e/1781506105/1466/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Qaraqalpaqstan
+https://stream9.itv.uz/t/HAQFk3tPOrj36GMhGhu5AA/e/1781506105/1467/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Buxoro
+https://stream9.itv.uz/t/UmPvnl7BXyxxTNbxXFAIvg/e/1781506106/1459/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Samarqand
+https://stream9.itv.uz/t/LICLhOFyDjB89bto06PHDg/e/1781506107/1468/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Renessans TV
+https://stream9.itv.uz/t/XfX8etAIqoEEi3z8S4mPDg/e/1781506084/1221/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",MYDAYTV
+https://stream9.itv.uz/t/ol5iRDqX0zaHDeLI5pT8rQ/e/1781633048/1265/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",DasturxonTV
+https://stream9.itv.uz/t/91rfVNaTXi6bo15Zh9wLSg/e/1781506085/1206/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Madaniyat va Marifat
+https://stream9.itv.uz/t/rtrFC7Qk3k1BwZJ5c8mQ0w/e/1781506088/1005/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Mahalla
+https://stream9.itv.uz/t/XSE_fmsH1u3_2QX0dodC8w/e/1781506089/1013/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",O'zbekiston tarixi FHD
+https://stream9.itv.uz/t/i9-P7d4Oqq-OzurnrePXgg/e/1781506091/1209/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Dunyo bo`ylab
+https://stream9.itv.uz/t/CRqoLpFtyqBfisBZnbr7RA/e/1781506092/1006/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Uzreport HD
+https://stream9.itv.uz/t/SmxSgybjPww0wuv1GUy9vA/e/1781506093/1015/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston"  group-title="O'zbekiston",Mimi TV
+https://stream9.itv.uz/t/HpU1hNp8tQrplnhvyrzsxw/e/1789994801/4006/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston",Setanta Sports 1
+https://stream9.itv.uz/t/2WzgFqtLGJLUl_tHYWRV1g/e/1782963648/1263/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston",Setanta Sports 2
+https://stream9.itv.uz/t/npX7sJI3QIYcJ-tcOW3C-g/e/1782964558/1264/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston",Sport TV
+https://stream9.itv.uz/t/s-h_eJcxHPNAlMQ1i1YiiA/e/1763668641/1004/index.m3u8
+#EXTINF:-1  group-title="O'zbekiston",Futbol TV
+https://stream9.itv.uz/t/cil3xRcQloAo-4d8oS5TtQ/e/1763668641/1010/index.m3u8
 #EXTINF:-1 tvg-logo="https://uzbeklar.biz/uploads/posts/2026-09/1789879041_arvoh.jpg" group-title="2026-kinolari",Arvoh va Firibgar
 https://a1.uzbeklar.biz/film/arvohvafiribgar.mp4
 #EXTINF:-1 tvg-logo="https://uzbeklar.biz/uploads/posts/2026-09/1789360795_moana.jpg" group-title="2026-kinolari",Moana
