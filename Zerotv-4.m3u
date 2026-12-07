@@ -1,4 +1,5 @@
 #EXTM3U8 
+#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
 #EXTINF:-1 tvg-id="Aqlvoy.uz@SD",Aqlvoy (1080p)
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BIZCinema.uz@SD",BIZ Cinema (1080p)
@@ -79,11 +80,6 @@ https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 tvg-id="Navo.uz@SD",Navo (576p)
 http://185.121.1.163:8083/Navo/index.m3u8
-#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🛠🚦05.12.2026|11-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
-https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
-
-
 #EXTINF:-1 group-title="Каналы с VPN",Сериал Пёс
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Каналы с VPN",Еврокино
@@ -102,8 +98,6 @@ http://vod.tuva.ru/nauka2/index.m3u8
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:-1 group-title="Каналы с VPN",Твоё ТВ HD Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-
-
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/121?unique=2026-07-24+07%3A18%3A08.849860&access_token=1d582dcd-0d9f-4ce7-94b9-b85a9f3c6825",KinoMix Юрич
 http://kinowalk.hopto.org/yurich_kinomix_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/367?unique=2026-08-20+21%3A26%3A12.233828&access_token=5eb8ee8a-8a44-4763-9f55-bfe6cdb9dae0",KinoMix Юрич 2
@@ -410,16 +404,12 @@ http://kinowalk.hopto.org/technodancemusic_live
 http://kinowalk.hopto.org/umelyiretro_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/350?unique=2026-07-28+15%3A30%3A52.044357&access_token=f8bb024a-3bb0-432e-a855-32f43147d5c6",Песни о любви
 http://kinowalk.hopto.org/meteor_live
-
-
 #EXTINF:-1 group-title="Viju",viju+ Comedy HD
 http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 group-title="Viju",viju+ Megahit HD 
 http://185.46.16.239:8000/VIP_Megahit
 #EXTINF:-1 group-title="Viju",viju+ Premiere HD
 http://185.46.16.239:8000/VIP_Premiere
-
-
 #EXTINF:-1 group-title="KINO+📺",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",viju+ Comedy HD
@@ -522,8 +512,6 @@ http://31.131.141.195:8000/play/2060/index.m3u8
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 #EXTINF:-1 group-title="KINO+📺",Бел 3 HD
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
-
-
 #EXTINF:-1 group-title="Україна 🇺🇦",ПЕРШИЙ HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦", Суспільне Перший (T2) (UA)
@@ -550,10 +538,8 @@ http://195.189.60.253/mason_tv_hd/video.m3u8
 
 https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV Кінозал" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/K1.png",FILM TV Кінозал
-
 https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="Новосілки ТБ" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/novosilkylogo2024best.png",Новосілки ТБ
-
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 group-title="Україна 🇺🇦",Бровари Кіно TV
 https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
@@ -603,8 +589,6 @@ http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr-lq/playlist.m3u8
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",Сфера ТВ
 http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
-
-
 #EXTINF:-1 group-title="МОЛДОВА 🇲🇩",Realitatea TV
 https://realitatealive.md/tv/rlive.m3u8
 #EXTINF:-1 group-title="МОЛДОВА 🇲🇩",Moldova TV sd
@@ -613,28 +597,19 @@ http://89.38.8.130:39435
 https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
 #EXTINF:-1 group-title="МОЛДОВА 🇲🇩",Jurnal TV
 http://91.235.165.117:8002/play/a070/index.m3u8
-
-
 #EXTINF:-1 group-title="Казахстан 🇰🇿",Казахстан 24
 https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 group-title="Кыргызстан 🇰🇬",312
 http://176.126.166.43:1935/live/312musik/chunklist_w1516016500.m3u8
 #EXTINF:-1 group-title="Кыргызстан 🇰🇬",312Кино 
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #EXTINF:-1 group-title="Кыргызстан 🇰🇬",Silk Way KG
 https://ikomg-kazakh.akamaized.net/kazakh/kazakh.m3u8
-
 #EXTINF:-1 group-title="Туркменистан (🇹🇲)",Altyn Asyr TM
-
-
 #EXTINF:-1 group-title="Узбекистан (🇺🇿)",ITV Cinema
 https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8
 #EXTINF:-1 group-title="Узбекистан (🇺🇿)",ITV Music
 https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
-
-
-
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",Al Zahra TV
 http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",Hadi TV3 (azrbaycanca)1
@@ -645,8 +620,6 @@ http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 http://live.cdn-vizi.workers.dev/?ID=53
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",ITV AZ
 http://live.cdn-vizi.workers.dev/?ID=109
-
-
 #EXTINF:-1 tvg-id="AM: Nor Hayastan" tvg-logo="https://cdn.epg.one/img2/2395.png" group-title="Армения 🇦🇲",Նոր Հայաստան
 http://45.11.139.43:8555/norhayastan/index.m3u8
 #EXTINF:-1 tvg-id="AM: Geghama TV" tvg-logo="https://mytv.do.am/logo/geghama.png" group-title="Армения 🇦🇲",Գեղամա TV
@@ -671,7 +644,6 @@ http://stream.radiovan.fm/stream/index.m3u8
 http://livestream.usatv.com/hls/m3u8/USARMENIA_NET1080.m3u8
 #EXTINF:-1 group-title="Армения 🇦🇲" tvg-logo="https://i.ibb.co/xS74qgH/SGN-12-18-2021-1639837346709.png",Luys
 http://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-
 #EXTINF:-1 group-title="Грузия 🇬🇪",Formula TV HD
 https://tv.cdn.xsg.ge/c4635/TVFormula/tracks-v1a1/index.m3u8
 #EXTINF:-1 group-title="Грузия 🇬🇪",1TV HD
@@ -684,12 +656,8 @@ https://tv.cdn.xsg.ge/gpb-radio1/tracks-a1/mono.m3u8?token=tva.org.ua
 https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/mono.m3u8?token=tva.org.ua
 #EXTINF:-1 group-title="Грузия 🇬🇪",Formula
 https://tv.cdn.xsg.ge/c4635/TVFormula/playlist.m3u8
-
-
 #EXTINF:-1 group-title="Латвия 🇱🇻",Re TV
 https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
-
-
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
@@ -710,8 +678,6 @@ http://185.46.16.239:8000/Nauka_2.0
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
 http://178.124.153.123:44400/rtg
-
-
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
 #EXTINF:-1 group-title="SPORT 🏆", Суспільне Київ
@@ -781,8 +747,6 @@ http://200.108.187.214:8000/play/a0ku/index.m3u8
 http://200.108.187.214:8000/play/a091/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆", ESPN 3
 http://200.108.187.214:8000/play/a0c3/index.m3u8
-
-
 #EXTINF:-1 group-title="CHILDREN'S 🧙",Піксель TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="Film TV Kids" group-title="CHILDREN'S 🧙" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVKIDS.png",Film TV Kids
@@ -843,8 +807,6 @@ http://45.145.32.13:20440/gulli_girl/index.m3u8?token=test
 http://46.149.191.217:9019/play/a010
 #EXTINF:-1 group-title="CHILDREN'S 🧙",Nickelodeon Многоязычный
 http://46.149.191.217:9011/play/a018
-
-
 #EXTINF:-1 group-title="МУЗИКА 🎶",Nashe Radio
 http://online.nasheradio.ua/NasheRadio_HD
 #EXTINF:-1 group-title="МУЗИКА 🎶",Наше Радіо
@@ -997,10 +959,8 @@ https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 http://5db313b643fd8.streamlock.net:1935/HITTV/HITTV/chunklist.m3u8
 #EXTINF:-1 tvg-id="RELAX.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/relax.png"  group-title="МУЗИКА 🎶",RELAX
 https://dash2.antik.sk/live/test_relax/playlist.m3u8
-
 #EXTINF:-1 group-title="Кухня",Кулинар ТВ
 http://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-
 #EXTINF:-1 group-title="RELAX 💐",Travel Guide TV
 http://cdn10.live-tv.od.ua:8081/leonovtv/test-abr/playlist.m3u8
 #EXTINF:-1 group-title="RELAX 💐",Better Life Nature Channel
@@ -1009,8 +969,6 @@ https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
 #EXTINF:-1 group-title="RELAX 💐",Stingray Naturescape
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
-
-
 #EXTINF:-1 group-title="ОБЩИЕ",Cirque du Soleil
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-67642f277c5e3b38af72dcdb.m3u8
 #EXTINF:-1 group-title="ОБЩИЕ",Russischer Jahrmarkt
@@ -1023,8 +981,6 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 https://flussonic.salomtv.uz/EURONEWS/video.m3u8
 #EXTINF:-1 group-title="ОБЩИЕ",Belsat TV
 http://91.246.72.88:8000/play/a01w/index.m3u8
-
-
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", UA:Перший
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.2.45/index.m3u8
@@ -1094,8 +1050,6 @@ https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", Капучино TV
 #EXTVLCOPT:http-user-agent=UA
 http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-
-
 #EXTINF:-1 group-title="TEST-29",cartoon_classic
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 group-title="TEST-29",detective_lam_hd HD
@@ -1118,9 +1072,6 @@ http://88.218.242.237:8001/Suspense_HD
 http://88.218.242.237:8001/kinoman
 #EXTINF:-1 group-title="TEST-29",pes-i-ko
 http://88.218.242.237:8001/pes-i-ko
-
-
-
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2021-10/1633673452_8s5a5s5.jpg" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 1Fasl/ 1
 https://s1.kxcdn.ru/Seriallar/Kalmar/1-FASL/Kalmar_S01_E01_HD_Daxshat.Net.mp4
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2021-10/1633673452_8s5a5s5.jpg" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 1Fasl/ 2
@@ -1139,7 +1090,6 @@ https://s1.kxcdn.ru/Seriallar/Kalmar/1-FASL/Kalmar_S01_E07_HD_Daxshat.Net.mp4
 https://s1.kxcdn.ru/Seriallar/Kalmar/1-FASL/Kalmar_S01_E08_HD_Daxshat.Net.mp4
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2021-10/1633673452_8s5a5s5.jpg" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 1Fasl/ 9
 https://s1.kxcdn.ru/Seriallar/Kalmar/1-FASL/Kalmar_S01_E09_HD_Daxshat.Net.mp4
-
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2024-12/1735421829-120876655-igra-v-kalmara.webp" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 2Fasl/ 1
 https://s1.kxcdn.ru/Seriallar/Kalmar/2-FASL/Kalmar_Oyini_S02_E01_HD_Daxshat.Net.mp4
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2024-12/1735421829-120876655-igra-v-kalmara.webp" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 2Fasl/ 2
@@ -1154,7 +1104,6 @@ https://s1.kxcdn.ru/Seriallar/Kalmar/2-FASL/Kalmar_Oyini_S02_E05_HD_Daxshat.Net.
 https://s1.kxcdn.ru/Seriallar/Kalmar/2-FASL/Kalmar_Oyini_S02_E06_HD_Daxshat.Net.mp4
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2024-12/1735421829-120876655-igra-v-kalmara.webp" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 2Fasl/ 7
 https://s1.kxcdn.ru/Seriallar/Kalmar/2-FASL/Kalmar_Oyini_S02_E07_HD_Daxshat.Net.mp4
-
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2025-07/1751396686-1763457084-igra-v-kalmara.webp" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 3Fasl/ 1
 https://kxcdn.ru/Seriallar/Kalmar_Oyini_3/Kalmar_S03_E01.mp4
 #EXTINF:-1 tvg-logo="https://daxshat.net/uploads/posts/2025-07/1751396686-1763457084-igra-v-kalmara.webp" group-title="Kalmar O'yini 1/2/3 Fasllari (t/s)", Kalmar O'yini 3Fasl/ 2
